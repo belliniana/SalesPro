@@ -1,0 +1,51 @@
+body {
+
+    background: #f8fafc;
+
+    font-family: Arial, sans-serif;
+}
+
+.metric-card {
+
+    border: none;
+
+    background:
+        linear-gradient(135deg,
+            #22c55e,
+            #15803d);
+
+    color: white;
+
+    transition: .3s;
+}
+
+.metric-card:hover {
+
+    transform:
+        translateY(-5px);
+}
+
+.card {
+
+    border-radius: 15px;
+
+    box-shadow:
+        0 4px 20px rgba(0, 0, 0, .08);
+}
+
+.navbar {
+
+    box-shadow:
+        0 2px 10px rgba(0, 0, 0, .2);
+}
+
+.progress {
+
+    height: 25px;
+}
+
+.table th {
+
+    background: #1e293b;
+    color: white;
+}
